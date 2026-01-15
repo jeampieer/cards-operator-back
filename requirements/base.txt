@@ -1,0 +1,15 @@
+Django==4.2.1
+django-environ==0.10.0
+django-filter==23.2
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.2.0
+pillow==9.4.0
+django-otp==1.2.0
+qrcode==7.4.2
+django-cors-headers
+django-import-export
+urllib3<2
+django-storages==1.13.1
+firebase-admin
+django-fcm
+fcm-django
